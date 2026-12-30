@@ -21,4 +21,4 @@ I also ran the method on data from December 2024 and December 2025. Its share pr
 
 Cell E6 on the Scenarios sheet switches between the base (1), best (2) and worst (3) cases. Yellow cells are inputs. The Sources sheet lists the annual reports and market data, with links.
 
-This is an educational project based on public information. It is not investment advice.
+Prepared by Mahir Tajwar Rahman. This is an educational project based on public information. It is not investment advice.
